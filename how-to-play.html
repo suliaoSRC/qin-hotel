@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c1c19">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="南岗夜话五部双人解谜的无剧透指南。两部手机如何进同一间房，选角色、交换线索、求助和续玩。">
+<title>双人游玩指南｜南岗夜话</title>
+<link rel="icon" href="art/icon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:dark;--ink:#fdf1d8;--paper:#0e211e;--thin:#b9ccbf36;--dim:#b5c8bc;--a:#ffbf87;--b:#92dfca;--edge:clamp(17px,5.8vw,32px)}
+*{box-sizing:border-box}
+body{margin:0;background:#071310;color:#e3e9dc;font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{margin:auto;max-width:640px;background:var(--paper);box-shadow:0 0 90px #0005}
+a{color:var(--b);text-decoration:none}
+a,summary{touch-action:manipulation}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{color:var(--ink);font-family:"Songti SC",SimSun,serif;line-height:1.4}
+h1{font-size:clamp(31px,8.8vw,46px);letter-spacing:.08em}
+h2{font-size:23px;letter-spacing:.04em;margin-bottom:14px}
+h3{font-size:19px;letter-spacing:.04em}
+strong{color:var(--ink)}.pair strong,.ready strong{white-space:nowrap}
+header{padding:calc(6px + env(safe-area-inset-top)) var(--edge) 16px;background:linear-gradient(#050a08ba,transparent 32%,#0a1916a1 60%,var(--paper) 98%),url("art/desk.webp") center 56% / cover}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.top a{padding:10px 0;color:#ffedcb}
+.brand{color:#fff2d4;letter-spacing:.16em;text-shadow:0 2px 4px #000}
+.brand:before{content:"";display:inline-block;width:9px;height:9px;transform:rotate(45deg);border:2px solid #ff9569;margin-right:9px;box-shadow:inset 0 0 0 2px #13231e,inset 0 0 0 3px #ff9569}
+header h1{margin-top:clamp(62px,19vw,110px);text-shadow:0 1px 10px #000}
+header p{color:#f4e4c3;font-size:14px;letter-spacing:.04em;margin-top:5px}
+.pad,section,footer{padding:0 var(--edge)}
+.lede{margin-bottom:18px}
+.pair{padding:16px 17px;background:#152d28;border-radius:8px;border:1px solid var(--thin);position:relative}
+.pair+.pair{margin-top:10px}
+.pair h3{display:flex;align-items:center;gap:9px;color:var(--a);margin-bottom:6px}
+.pair.second h3{color:var(--b)}
+i.num{font:600 14px/27px Georgia,serif;border:1px solid;border-radius:50%;width:27px;text-align:center;display:inline-block;flex:none}
+.warn{color:var(--a);margin-top:6px;font-size:15px}
+.ready{padding:20px 0;border-bottom:1px dashed #adceb861}
+.ready h3{margin-bottom:7px}
+.live{display:inline-block;border-radius:4px;font:500 14px/26px system-ui,sans-serif;vertical-align:2px;background:#081712;padding:0 10px;white-space:nowrap;color:#f4eee0}
+.live:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#99ebbe;box-shadow:0 0 8px #5dffd8;margin:0 6px 2px 0}
+.coop{padding:20px 0 10px}
+.coop h2{margin-bottom:8px}
+.coop p+p{margin-top:8px;color:var(--dim);font-size:15px}
+nav{display:flex;justify-content:space-around;gap:4px;padding:4px var(--edge) 16px;border-bottom:1px solid var(--thin)}
+nav a{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:15px}
+section{padding-top:28px;scroll-margin-top:10px}
+section>p{margin-bottom:14px}
+.kicker{font-size:13px;color:var(--a);letter-spacing:.12em;margin-bottom:5px}
+.dialogue{padding:17px 16px;background:#0b1917;border-left:2px solid var(--a);border-radius:0 6px 6px 0}
+.dialogue p{display:flex;gap:12px}
+.dialogue p+p{margin-top:10px}
+.dialogue b{color:var(--a);font-weight:500;flex:none}
+.dialogue p:nth-child(even) b{color:var(--b)}
+.note{font-size:15px;color:var(--dim);margin:12px 0 0}
+.stories a{position:relative;display:block;padding:12px 23px 12px 0;border-top:1px solid var(--thin)}
+.stories a:after{content:'›';font:24px Georgia;position:absolute;right:0;top:calc(50% - 14px)}
+.stories b,.stories span{display:block}
+.stories b{font-size:17px;color:var(--ink)}
+.stories span{font-size:14px;color:var(--dim)}
+.stories em{font-style:normal;color:var(--a);font-weight:400;font-size:13px;margin-left:10px;white-space:nowrap}
+details{border-top:1px solid var(--thin)}
+details:last-child{border-bottom:1px solid var(--thin)}
+summary{cursor:pointer;list-style:none;padding:14px 26px 14px 0;position:relative;color:var(--ink);font-weight:550}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'＋';color:var(--b);position:absolute;right:0}
+details[open] summary:after{content:'−'}
+details p{margin:0 0 14px;color:#d1ded6}
+footer{text-align:center;padding-top:30px;padding-bottom:calc(32px + env(safe-area-inset-bottom));font-size:14px;color:var(--dim)}
+.enter{background:#e9bc80;color:#17211d;font-size:17px;font-weight:700;letter-spacing:.08em;display:block;padding:13px 4px;border-radius:6px;margin:0 0 14px}
+@media(min-width:680px){body{padding:30px 0}main{border:1px solid var(--thin);border-radius:12px;overflow:hidden}header{background-position:center 58%}}
+@media print{body{background:white;color:#15221d;padding:0}main{background:white;box-shadow:none}header{background:none}header h1{margin-top:10px}main *{color:#15221d!important;background:none!important;text-shadow:none!important}.pair,section,details{break-inside:avoid}details>p{display:block!important}nav{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div id="start">
+<header>
+<div class="top"><b class="brand">南岗夜话</b><a href="./">游戏大厅 ↗</a></div>
+<h1>双人游玩指南</h1>
+<p>两人合作　·　每局约半小时　·　无剧透</p>
+</header>
+<div class="pad">
+<p class="lede">两人各用一部手机，打开浏览器。游戏没有内置语音，请当面聊或另开语音通话。</p>
+<div class="pair">
+<h3><i class="num">01</i>建房的人</h3>
+<p>选好故事，点<strong>「建立房间」</strong>，再点<strong>「邀请搭档」</strong>。让对方扫码，或点「复制邀请链接」私发给对方。</p>
+<p class="warn">一人一张房卡。地址栏里的链接自己留。</p>
+</div>
+<div class="pair second">
+<h3><i class="num">02</i>收到邀请的人</h3>
+<p>打开对方发的链接，直接进房。若只看到封面，点<strong>「已有邀请」</strong>，粘贴完整链接后点「加入房间」。</p>
+</div>
+<div class="ready">
+<h3>看到 <span class="live">搭档在线</span> 后，分头选角</h3>
+<p>谁建房都行，角色由你们自己选。两人选不同的身份，各点<strong>「我准备好了」</strong>。酒店里点<strong>「拿起听筒」</strong>。先后按就行。</p>
+</div>
+<div class="coop">
+<h2>各看各的屏幕，开口配合</h2>
+<p>两边的画面不同。先告诉对方<strong>你看见了什么，能动什么</strong>。一次试一个动作，问对方「你那边哪里变了？」</p>
+<p>看左上角提示，轮流动手。每幕读完，两人都要点底部按钮继续。卡住时点「提示」，第三层含解法。</p>
+</div>
+</div>
+</div>
+<nav aria-label="指南目录"><a href="#stories">选故事</a><a href="#example">怎么配合</a><a href="#help">卡住或掉线</a></nav>
+<section id="stories" class="stories">
+<div class="kicker">五个故事各自独立</div>
+<h2>今晚去哪儿？</h2>
+<p>第一次玩可以从酒店开始。想慢慢推理，选前两部。后三部有追逐，倒计时可以关。点故事名进入对应封面。</p>
+<a href="./#hotel"><b>秦朝酒店探秘<em>微恐 · 无追逐</em></b><span>夜班接线员 × 末房住客　·　查「旧物」</span></a>
+<a href="./#parcel"><b>泊寓快递疑云<em>独居悬疑 · 无追逐</em></b><span>林栀 × 许嘉　·　查「物证」</span></a>
+<a href="./#dan"><b>丹水坑丧尸潮<em>丧尸 · 突然撞击</em></b><span>林穗 × 周棉　·　查「相册」</span></a>
+<a href="./#rong"><b>融德里鬼戏台<em>幽灵 · 近景惊吓可关</em></b><span>方遥 × 唐杏　·　查「戏单」</span></a>
+<a href="./#market"><b>融悦汇超市传说<em>地宫 · 水下幽闭</em></b><span>阿澄 × 小渔　·　查「盘点本」</span></a>
+</section>
+<section id="example">
+<div class="kicker">下面的例子不在游戏里</div>
+<h2>试着这样跟搭档说</h2>
+<div class="dialogue">
+<p><b>甲</b>我这儿有三个开关，分别画着伞、鞋和船。你那边有什么？</p>
+<p><b>乙</b>三盏灯，都没亮。纸上写着要点亮靠窗那盏。你先试伞。</p>
+<p><b>甲</b>我按了伞。哪盏亮了？</p>
+<p><b>乙</b>靠门那盏。先关掉，再试鞋。我来记哪盏灯对应哪个开关。</p>
+</div>
+<p class="note">两人面对的方向可能相反。说「靠窗那盏」比「左边那个」更容易对上。听到连续的声音，先报次数和停顿，再说你猜它是什么。</p>
+</section>
+<section id="help">
+<div class="kicker">随时回来查</div>
+<h2>卡住了，先看哪儿？</h2>
+<details><summary>一直在等人，或拿到同一张房卡</summary>
+<p>先对照左上角。如果都在等人，可能各建了一间房，或两人打开了同一张房卡。留一个人在房里，从右上角菜单点「邀请搭档或重发链接」。另一人关掉进错的页面，打开新收到的链接。</p>
+<p>若只是在选角时选错了，开局前先点「取消准备」，再选空着的角色。</p></details>
+<details><summary>已经解出来了，为什么没进下一幕？</summary>
+<p>先问对方「你现在看到哪个按钮？」。有些机关要两个人分别提交，有些要一人操作、另一人报变化，再换手。按钮灰着时，往下滑看看还有什么没查、没选或没确认。</p>
+<p>看到「等搭档读完」时，等对方读完这一幕并点页面底部的按钮。先按的人不用反复点。</p></details>
+<details><summary>线索记不住，又不想直接看答案</summary>
+<p>点顶栏的「旧物」「物证」「相册」「戏单」或「盘点本」回看。里面能写个人便笺，只存在自己这张房卡的本机浏览器里，搭档看不到。</p>
+<p>点「提示」先看第一层。还卡着再点「再翻一张」。第三层标着「含答案」，想自己推就停在第二层。</p></details>
+<details><summary>怕突然出声，或者听不清台词</summary>
+<p>先调低音量。顶栏喇叭可以静音，五部都能靠文字和画面通关。点带播放符号的字幕可以暂停或重听。酒店住客的对白用字幕呈现，遇到「前台来电」可以点开。</p>
+<p>想保留对白和机关声，在菜单单关「循环环境声」或「配乐」。玩戏台时，两部手机可以各自关闭「近景惊吓」。</p></details>
+<details><summary>追逐时怎么分工？来不及怎么办？</summary>
+<p>先商量好，一人跑，一人报路。每走一步看顶栏，留意什么时候轮到自己报路。两人都就位才开始计时，可以提前关掉倒计时。</p>
+<p>走错或超时只需重跑这一段。计时归零时由当下跑的人确认重来，指路的人等一下。若途中刷新或检测到断线，重连后保留已走的步数，这一轮不计时。已经超时的仍要重跑。</p></details>
+<details><summary>掉线、换手机或想明天再玩</summary>
+<p><strong>临时掉线</strong>　两人都把原页面切回前台，等「搭档在线」。连不上时检查网络，必要时改用移动数据或其他 Wi-Fi。房间依赖公共中继，偶尔会有延迟。</p>
+<p><strong>下次再玩</strong>　点右上角菜单的「暂时离开 · 保留进度」。之后各自用原浏览器打开同一故事，点封面上继续上次进度的按钮。五部进度分开保存。</p>
+<p><strong>换设备</strong>　请还保留进度的人留在线上，从菜单重发邀请。个人便笺不会跟着换机。两边都清除了浏览器数据就无法恢复进度。</p></details>
+</section>
+<footer><a class="enter" href="./">进入南岗夜话　→</a><p>这份指南可以转发。房卡请只发给搭档。</p></footer>
+</main>
+</body>
+</html>
